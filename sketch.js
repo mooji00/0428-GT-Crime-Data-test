@@ -73,7 +73,7 @@ function draw() {
 
   //map
   push();
-  tint(255, 45); 
+  tint(255, 25); 
   image(mapImg, 0, 0, width, height);
   pop();
 
